@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>فيديو وشرح أخذ حقنة الإنسولين والتعايش مع السكري | دليل رعاية السكري</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">+</span>
+        <span>دليل رعاية السكري</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="diabetic-coma.html">غيبوبة السكري</a></li>
+        <li><a href="blood-sugar.html">ارتفاع وانخفاض السكر</a></li>
+        <li><a href="foot-care.html">القدم السكري والأظافر</a></li>
+        <li><a href="chronic-complications.html">المضاعفات المزمنة</a></li>
+        <li><a href="insulin-injection.html" class="active">حقنة الإنسولين (فيديو)</a></li>
+        <li><a href="diabetic-coma.html#emergency" class="nav-emergency-btn">طوارئ السكري</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="breadcrumb">
+          <a href="index.html">الرئيسية</a>
+          <span>/</span>
+          <span>طريقة أخذ حقنة الإنسولين والتعايش مع السكري</span>
+        </div>
+        <span class="hero-badge">دليل مرئي عملي للمريض</span>
+        <h1>كيف يأخذ مريض السكري حقنة الإنسولين ويتعامل مع المرض؟</h1>
+        <p>
+          شاهد العرض المرئي التفاعلي خطوة بخطوة لتعلم طريقة تحضير قلم الإنسولين، اختيار موضع الحقن،
+          الحقن الآمن بدون ألم، وكيفية التعايش اليومي بثقة مع السكري.
+        </p>
+        <div class="hero-actions">
+          <a href="#patient-video" class="btn btn-primary">مشاهدة فيديو المريض الآن</a>
+          <a href="#steps-guide" class="btn btn-outline">الخطوات السبع بالتفصيل</a>
+        </div>
+      </div>
+      <div class="hero-image-card">
+        <img src="images/insulin-injection.svg" alt="شرح طريقة أخذ حقنة الإنسولين بزاوية 90 درجة" />
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+      <div class="quick-nav-pills">
+        <a href="#patient-video" class="pill">فيديو المريض العملي</a>
+        <a href="#video-demo" class="pill">العرض المرئي التفاعلي</a>
+        <a href="#steps-guide" class="pill">الخطوات السبع للحقن</a>
+        <a href="#daily-living" class="pill">التعايش اليومي مع المرض</a>
+      </div>
+
+      <!-- Patient Video -->
+      <section class="real-video-box" id="patient-video">
+        <h2>فيديو عملي: كيف يأخذ المريض حقنة الإنسولين ويتعامل مع المرض</h2>
+        <video controls preload="metadata" playsinline>
+          <source src="WhatsApp%20Video%202026-12-04%20at%207.52.21%20PM.mp4" type="video/mp4" />
+          متصفحك لا يدعم تشغيل الفيديو.
+        </video>
+      </section>
+
+      <!-- Interactive Animated Video Player -->
+      <section id="video-demo">
+        <div class="section-header" style="margin-bottom: 1.25rem;">
+          <h2>عرض مرئي تفاعلي: خطوات أخذ حقنة الإنسولين</h2>
+          <p>يمكنك التنقل بين المراحل أو إيقاف العرض في أي لحظة لمتابعة كل خطوة بوضوح.</p>
+        </div>
+
+        <div class="video-player-card">
+          <div class="video-stage">
+            <canvas id="injectionCanvas" width="800" height="450"></canvas>
+          </div>
+          <div class="video-caption-bar">
+            <span id="videoCaptionText">جاري تحميل العرض التوضيحي...</span>
+            <span id="videoTimeDisplay" style="color: #5eead4; white-space: nowrap;">0ث / 26ث</span>
+          </div>
+          <div class="video-controls">
+            <button type="button" id="videoPlayPause" class="btn btn-primary">إيقاف مؤقت ⏸</button>
+            <button type="button" id="videoRestart" class="btn btn-outline">إعادة من البداية ↺</button>
+            <div class="video-timeline" aria-label="شريط التقدم">
+              <div class="video-timeline-fill" id="videoTimelineFill"></div>
+            </div>
+          </div>
+          <div class="video-step-tabs">
+            <button type="button" class="video-step-btn active" data-step="0">1. التحضير</button>
+            <button type="button" class="video-step-btn" data-step="1">2. تفريغ الهواء</button>
+            <button type="button" class="video-step-btn" data-step="2">3. مواضع الحقن</button>
+            <button type="button" class="video-step-btn" data-step="3">4. الحقن والانتظار 10ث</button>
+            <button type="button" class="video-step-btn" data-step="4">5. التخلص الآمن والتعايش</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Detailed Steps Guide -->
+      <article class="content-card" id="steps-guide">
+        <h2>الخطوات السبع الآمنة لأخذ حقنة الإنسولين</h2>
+        <div class="two-col-grid">
+          <div class="info-box prevention">
+            <h3>1. التحضير والنظافة</h3>
+            <ul class="styled-list">
+              <li>اغسل يديك جيداً بالماء والصابون.</li>
+              <li>تأكد من نوع الإنسولين وتاريخ الصلاحية (وإذا كان عكراً، دحرجه بلطف بين راحتي يديك 10 مرات دون رجّ عنيف).</li>
+              <li>ركّب إبرة جديدة معقمة قبل كل حقنة.</li>
+            </ul>
+          </div>
+          <div class="info-box prevention">
+            <h3>2. تفريغ الهواء وضبط الجرعة</h3>
+            <ul class="styled-list">
+              <li>اضبط القلم على <strong>وحدتين</strong> وأمسكه عمودياً للأعلى واضغط الزر حتى تظهر قطرة إنسولين.</li>
+              <li>اضبط الجرعة الموصوفة من طبيبك بدقة.</li>
+            </ul>
+          </div>
+          <div class="info-box prevention">
+            <h3>3. اختيار موضع الحقن وتدويره</h3>
+            <ul class="styled-list">
+              <li>المواضع المناسبة: البطن (بعيداً عن السرة بنحو 5 سم)، أو مقدمة/جانب الفخذ، أو أعلى الذراع.</li>
+              <li>احرص على تغيير موضع الحقن في كل مرة لتجنب التكتلات الدهنية تحت الجلد.</li>
+              <li>عقّم الجلد واتركه يجف تماماً قبل الحقن.</li>
+            </ul>
+          </div>
+          <div class="info-box prevention">
+            <h3>4. الحقن والانتظار 10 ثوانٍ</h3>
+            <ul class="styled-list">
+              <li>أدخل الإبرة عمودياً بزاوية <strong>90 درجة</strong> بسلاسة.</li>
+              <li>اضغط زر الحقن بالكامل حتى يصل المؤشر إلى الصفر.</li>
+              <li>انتظر <strong>10 ثوانٍ كاملة</strong> قبل سحب الإبرة لضمان دخول الجرعة بالكامل، ولا تفرك موضع الحقن.</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Dealing with Diabetes Daily -->
+      <article class="content-card" id="daily-living">
+        <h2>كيف يتعامل المريض مع السكري يومياً؟</h2>
+        <div class="split-feature">
+          <div>
+            <div class="info-box" style="margin-bottom: 1rem;">
+              <h3>الروتين اليومي للتعايش الآمن</h3>
+              <ul class="styled-list">
+                <li><strong>الالتزام بالوجبة بعد الحقن:</strong> تناول وجبتك فوراً بعد أخذ حقنة الإنسولين السريع ولا تؤخرها لتجنب هبوط السكر.</li>
+                <li><strong>قياس السكر بانتظام:</strong> سجّل قراءاتك اليومية لتعرف استجابة جسمك للأكل والنشاط البدني.</li>
+                <li><strong>التخلص الآمن من الإبر:</strong> ضع الإبرة المستعملة في حاوية مخصصة للأدوات الحادة ولا ترمِها مكشوفة.</li>
+                <li><strong>حفظ القلم:</strong> القلم قيد الاستخدام يُحفظ في درجة حرارة الغرفة المعتدلة، والأقلام غير المفتوحة في الثلاجة (دون تجميد).</li>
+                <li><strong>الاستعداد للطوارئ:</strong> احمل دائماً مصدراً سريعاً للجلوكوز وبطاقة تعريفية تفيد بأنك مصاب بالسكري.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="feature-img">
+            <img src="images/coma-prevention.svg" alt="الالتزام بالأدوية والبطاقة التعريفية لمريض السكري" />
+          </div>
+        </div>
+      </article>
+
+      <section class="references-box">
+        <h3>المصادر الطبية (References)</h3>
+        <ul class="styled-list">
+          <li>Centers for Disease Control and Prevention (CDC). Insulin Pen Injection Guidelines and Site Rotation.</li>
+          <li>NHS. How to Inject Insulin Safely (10-Second Hold &amp; Sharps Disposal).</li>
+          <li>Mayo Clinic. Diabetes Management: Insulin Administration and Daily Living.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">دليل رعاية السكري الشامل</div>
+          <p>التدريب الصحيح على أخذ الإنسولين يمنحك أماناً وثقة في التعايش اليومي مع السكري.</p>
+        </div>
+        <div>
+          <div class="footer-title">صفحات الدليل</div>
+          <ul class="footer-links">
+            <li><a href="index.html">الصفحة الرئيسية</a></li>
+            <li><a href="diabetic-coma.html">الحماية من غيبوبة السكري</a></li>
+            <li><a href="blood-sugar.html">ارتفاع وانخفاض سكر الدم</a></li>
+            <li><a href="foot-care.html">العناية بالقدم السكري والأظافر</a></li>
+            <li><a href="chronic-complications.html">المضاعفات المزمنة للسكري</a></li>
+            <li><a href="insulin-injection.html">فيديو حقنة الإنسولين</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">موضوعات ذات صلة</div>
+          <ul class="footer-links">
+            <li><a href="diabetic-coma.html">الوقاية من غيبوبة السكري</a></li>
+            <li><a href="blood-sugar.html#sugar-checker">تقييم قراءة السكر</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 دليل رعاية السكري الشامل</span>
+        <a href="index.html">العودة للرئيسية</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

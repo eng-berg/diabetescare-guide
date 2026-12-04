@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ارتفاع وانخفاض سكر الدم | دليل رعاية السكري</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-icon">+</span>
+        <span>دليل رعاية السكري</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="diabetic-coma.html">غيبوبة السكري</a></li>
+        <li><a href="blood-sugar.html" class="active">ارتفاع وانخفاض السكر</a></li>
+        <li><a href="foot-care.html">القدم السكري والأظافر</a></li>
+        <li><a href="chronic-complications.html">المضاعفات المزمنة</a></li>
+        <li><a href="insulin-injection.html">حقنة الإنسولين (فيديو)</a></li>
+        <li><a href="diabetic-coma.html#emergency" class="nav-emergency-btn">طوارئ السكري</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="breadcrumb">
+          <a href="index.html">الرئيسية</a>
+          <span>/</span>
+          <span>ارتفاع وانخفاض سكر الدم</span>
+        </div>
+        <span class="hero-badge">دليل التوازن اليومي</span>
+        <h1>ارتفاع وانخفاض سكر الدم</h1>
+        <p>
+          التحكم في سكر الدم يقيك من المضاعفات ويمنحك حياة أفضل. تعرف على الفارق بين ارتفاع سكر الدم (الهيبرجليسيميا)
+          وانخفاض سكر الدم (الهيبوجليسيميا) وكيفية التصرف السريع والآمن في كل حالة.
+        </p>
+        <div class="hero-actions">
+          <a href="#hyperglycemia" class="btn btn-primary">ارتفاع السكر (الهيبرجليسيميا)</a>
+          <a href="#hypoglycemia" class="btn btn-outline">انخفاض السكر (الهيبوجليسيميا)</a>
+        </div>
+      </div>
+      <div class="hero-image-card">
+        <img src="images/blood-sugar-levels.svg" alt="توضيح ارتفاع وانخفاض سكر الدم وجهاز القياس" />
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <div class="container">
+      <div class="quick-nav-pills">
+        <a href="#sugar-checker" class="pill">فحص قراءة السكر</a>
+        <a href="#hyperglycemia" class="pill">ارتفاع سكر الدم</a>
+        <a href="#hypoglycemia" class="pill">انخفاض سكر الدم</a>
+        <a href="#references" class="pill">المصادر</a>
+      </div>
+
+      <!-- Interactive Sugar Checker -->
+      <section class="interactive-widget" id="sugar-checker">
+        <h2>أداة التقييم السريع لقراءة سكر الدم</h2>
+        <p>أدخل قراءة جهاز قياس السكر (مجم/دسل) لمعرفة التصنيف والإجراء الإرشادي المناسب:</p>
+        <div class="widget-controls">
+          <input type="number" id="sugarInput" class="widget-input" placeholder="مثال: 65 أو 120 أو 320" min="10" max="1000" />
+          <button type="button" id="checkSugarBtn" class="btn btn-primary">تقييم القراءة</button>
+        </div>
+        <div id="sugarResult" class="widget-result" role="status" aria-live="polite"></div>
+      </section>
+
+      <!-- Section 1: Hyperglycemia -->
+      <section class="content-card" id="hyperglycemia">
+        <h2>أولاً: ارتفاع سكر الدم (الهيبرجليسيميا)</h2>
+        <p><strong>التعريف:</strong> هو زيادة مستوى السكر في الدم عن المعدل الطبيعي.</p>
+
+        <div class="two-col-grid">
+          <div class="info-box symptoms">
+            <h3>الأعراض</h3>
+            <ul class="styled-list">
+              <li>زغللة في العين.</li>
+              <li>جفاف في الفم.</li>
+              <li>عطش شديد.</li>
+              <li>جوع شديد.</li>
+              <li>كثرة التبول.</li>
+              <li>الشعور بالتعب والإرهاق.</li>
+            </ul>
+          </div>
+          <div class="info-box prevention">
+            <h3>النصائح</h3>
+            <ul class="styled-list">
+              <li>الالتزام بالنظام الغذائي الصحي وتجنب السكريات والحلويات.</li>
+              <li>اشرب كمية كافية من الماء على مدار اليوم.</li>
+              <li>مارس النشاط البدني بانتظام (مثل المشي 30 دقيقة يومياً).</li>
+              <li>تناول الأدوية أو الإنسولين حسب وصف الطبيب، ولا توقفها من نفسك.</li>
+              <li>قم بقياس مستوى السكر بانتظام.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="emergency-banner">
+          <h3>علامات الخطر (توجه للطبيب بشكل عاجل عند ظهورها)</h3>
+          <ul class="styled-list">
+            <li>ارتفاع شديد في السكر (أكثر من <strong>300 مجم/دسل</strong>).</li>
+            <li>قيء متكرر أو ألم في البطن.</li>
+            <li>تنفس سريع وعميق.</li>
+            <li>رائحة نفس تشبه الفاكهة.</li>
+            <li>تشوش في الوعي أو فقدان الوعي.</li>
+            <li>جفاف شديد وعدم القدرة على شرب السوائل.</li>
+          </ul>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="info-box avoid">
+            <h3>الأمور التي يجب تجنبها</h3>
+            <ul class="styled-list">
+              <li>السكريات والحلويات.</li>
+              <li>المشروبات الغازية.</li>
+              <li>الأطعمة السريعة.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>الملاحظات المهمة</h3>
+            <ul class="styled-list">
+              <li>لا تتوقف عن تناول أدويتك حتى لو شعرت بتحسن.</li>
+              <li>أبلغ الطبيب عند استمرار ارتفاع السكر.</li>
+              <li>احرص على المتابعة الدورية.</li>
+              <li>التحكم في سكر الدم يقيك من المضاعفات ويمنحك حياة أفضل.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Hypoglycemia -->
+      <section class="content-card" id="hypoglycemia">
+        <h2>ثانياً: انخفاض سكر الدم (الهيبوجليسيميا)</h2>
+        <p>
+          <strong>التعريف:</strong> هو انخفاض السكر عن المستوى المستهدف؛ ويُعد أقل من <strong>70 مجم/دسل</strong>
+          (نحو 3.9 مليمول/لتر) منخفضاً لدى كثير من مرضى السكري. وقد يحدث مع الإنسولين أو بعض أدوية السكري،
+          أو عند تأخير الوجبات أو زيادة النشاط البدني.
+        </p>
+
+        <div class="two-col-grid">
+          <div class="info-box symptoms">
+            <h3>الأعراض</h3>
+            <ul class="styled-list">
+              <li>رعشة، تعرّق، جوع، دوخة أو ضعف.</li>
+              <li>خفقان، قلق، تنميل حول الفم، تشوش الرؤية أو صعوبة التركيز.</li>
+              <li>قد لا تلاحظ أعراضاً واضحة أحياناً.</li>
+            </ul>
+          </div>
+          <div class="info-box prevention">
+            <h3>النصائح (قاعدة 15 / 15)</h3>
+            <ul class="styled-list">
+              <li>إذا ظهرت الأعراض، افحص السكر إن أمكن.</li>
+              <li>إذا كان أقل من 70 مجم/دسل (أو أقل من 4 مليمول/لتر حسب خطتك)، وأنت واعٍ وقادر على البلع، تناول <strong>15 غراماً</strong> من السكر سريع الامتصاص، مثل أقراص الجلوكوز أو نصف كوب عصير أو مشروب غازي عادي.</li>
+              <li>انتظر <strong>15 دقيقة</strong> وأعد القياس. إذا ظل منخفضاً، كرر العلاج. بعد التحسن، تناول وجبتك أو وجبة خفيفة إذا كانت الوجبة التالية بعيدة.</li>
+              <li>احمل مصدراً سريعاً للجلوكوز، وراجع طبيبك إذا تكررت النوبات. لا تغيّر جرعة الدواء بنفسك.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="emergency-banner">
+          <h3>علامات الخطر (حالة طارئة — اطلب الإسعاف)</h3>
+          <ul class="styled-list">
+            <li>الإغماء، التشنج، الارتباك الشديد أو عدم القدرة على البلع حالة طارئة؛ اطلب الإسعاف فوراً.</li>
+            <li>لا تعطِ فاقد الوعي طعاماً أو شراباً. ضعه على جانبه، واستخدم الجلوكاجون إن توفر وكنت تعرف طريقة استعماله، وابقَ معه حتى وصول المساعدة.</li>
+          </ul>
+        </div>
+
+        <div class="two-col-grid">
+          <div class="info-box avoid">
+            <h3>الأمور التي يجب تجنبها</h3>
+            <ul class="styled-list">
+              <li>لا تقُد السيارة أو تواصل الرياضة أثناء الانخفاض.</li>
+              <li>لا تعتمد على الشوكولاتة للعلاج السريع؛ فقد يتأخر امتصاص السكر.</li>
+              <li>لا تعطِ شيئاً عن طريق الفم لمن لا يستطيع البلع.</li>
+              <li>لا توقف دواءك أو تعدل جرعته بنفسك.</li>
+            </ul>
+          </div>
+          <div class="info-box">
+            <h3>الملاحظات المهمة</h3>
+            <ul class="styled-list">
+              <li>تكرار الانخفاض، حدوثه ليلاً أو عدم إحساسك بأعراضه يستدعي مراجعة الطبيب.</li>
+              <li>قد تختلف الكمية المناسبة للأطفال؛ اتبع تعليمات طبيب الطفل.</li>
+              <li>هذه إرشادات عامة، واتبع خطة الرعاية التي وضعها طبيبك.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="references-box" id="references">
+        <h3>مصادر قسم انخفاض السكر</h3>
+        <ul class="styled-list">
+          <li>NHS: <a href="https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/" target="_blank" rel="noopener">https://www.nhs.uk/conditions/low-blood-sugar-hypoglycaemia/</a></li>
+          <li>CDC: <a href="https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html" target="_blank" rel="noopener">https://www.cdc.gov/diabetes/treatment/treatment-low-blood-sugar-hypoglycemia.html</a></li>
+          <li>NIDDK: <a href="https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia" target="_blank" rel="noopener">https://www.niddk.nih.gov/health-information/diabetes/overview/preventing-problems/low-blood-glucose-hypoglycemia</a></li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-title">دليل رعاية السكري الشامل</div>
+          <p>التحكم في سكر الدم يقيك من المضاعفات ويمنحك حياة أفضل.</p>
+        </div>
+        <div>
+          <div class="footer-title">صفحات الدليل</div>
+          <ul class="footer-links">
+            <li><a href="index.html">الصفحة الرئيسية</a></li>
+            <li><a href="diabetic-coma.html">الحماية من غيبوبة السكري</a></li>
+            <li><a href="blood-sugar.html">ارتفاع وانخفاض سكر الدم</a></li>
+            <li><a href="foot-care.html">العناية بالقدم السكري والأظافر</a></li>
+            <li><a href="chronic-complications.html">المضاعفات المزمنة للسكري</a></li>
+          </ul>
+        </div>
+        <div>
+          <div class="footer-title">موضوعات ذات صلة</div>
+          <ul class="footer-links">
+            <li><a href="diabetic-coma.html">الوقاية من غيبوبة السكري</a></li>
+            <li><a href="chronic-complications.html">المضاعفات المزمنة للسكري</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 دليل رعاية السكري الشامل</span>
+        <a href="index.html">العودة للرئيسية</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

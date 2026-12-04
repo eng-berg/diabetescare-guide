@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="24" fill="#ECFDF5"/>
+  <circle cx="495" cy="95" r="65" fill="#A7F3D0"/>
+  <!-- Healthy Tooth -->
+  <path d="M195 100 C160 100 135 128 140 175 C144 212 162 285 182 285 C195 285 202 238 215 238 C228 238 235 285 248 285 C268 285 286 212 290 175 C295 128 270 100 235 100 C222 100 218 110 215 110 C212 110 208 100 195 100Z" fill="#FFFFFF" stroke="#0D9488" stroke-width="7"/>
+  <!-- Sparkle -->
+  <path d="M135 115 L143 132 L160 140 L143 148 L135 165 L127 148 L110 140 L127 132 Z" fill="#0284C7"/>
+  <!-- Skin Care Moisturizer Bottle (Right) -->
+  <rect x="355" y="135" width="115" height="160" rx="20" fill="#FFFFFF" stroke="#059669" stroke-width="6"/>
+  <rect x="392" y="102" width="40" height="33" rx="6" fill="#059669"/>
+  <rect x="380" y="90" width="64" height="14" rx="7" fill="#0F766E"/>
+  <path d="M412 180 C412 180 390 210 390 226 C390 238 400 248 412 248 C424 248 434 238 434 226 C434 210 412 180 412 180Z" fill="#A7F3D0" stroke="#059669" stroke-width="4"/>
+</svg>

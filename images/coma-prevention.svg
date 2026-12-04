@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="24" fill="#FEF2F2"/>
+  <circle cx="510" cy="85" r="70" fill="#FEE2E2"/>
+  <circle cx="95" cy="325" r="75" fill="#E0F2FE"/>
+  <!-- Emergency Cross Badge -->
+  <rect x="235" y="45" width="130" height="130" rx="28" fill="#DC2626"/>
+  <path d="M300 75 V145 M265 110 H335" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round"/>
+  <!-- Medical ID Card -->
+  <rect x="85" y="205" width="195" height="125" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+  <rect x="105" y="228" width="44" height="44" rx="10" fill="#FEE2E2"/>
+  <path d="M127 238 V262 M115 250 H139" stroke="#DC2626" stroke-width="6" stroke-linecap="round"/>
+  <rect x="165" y="232" width="95" height="12" rx="6" fill="#0F172A"/>
+  <rect x="165" y="255" width="70" height="10" rx="5" fill="#94A3B8"/>
+  <rect x="105" y="290" width="155" height="12" rx="6" fill="#E2E8F0"/>
+  <!-- Insulin Pen & Glucometer -->
+  <rect x="330" y="200" width="185" height="130" rx="16" fill="#FFFFFF" stroke="#0284C7" stroke-width="4"/>
+  <rect x="355" y="225" width="38" height="80" rx="8" fill="#0284C7"/>
+  <rect x="364" y="210" width="20" height="15" rx="3" fill="#94A3B8"/>
+  <circle cx="445" cy="265" r="38" fill="#FEF3C7" stroke="#D97706" stroke-width="4"/>
+  <path d="M445 245 V267 M445 279 V282" stroke="#D97706" stroke-width="7" stroke-linecap="round"/>
+</svg>

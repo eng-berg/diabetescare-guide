@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="24" fill="#FEF2F2"/>
+  <circle cx="485" cy="95" r="70" fill="#FEE2E2"/>
+  <circle cx="115" cy="315" r="75" fill="#CCFBF1"/>
+  <!-- Heart -->
+  <path d="M235 285 C235 285 130 218 130 148 C130 108 162 82 198 82 C218 82 230 92 235 104 C240 92 252 82 272 82 C308 82 340 108 340 148 C340 218 235 285 235 285Z" fill="#DC2626"/>
+  <!-- ECG Pulse Line -->
+  <polyline points="155,175 190,175 208,138 228,215 248,152 265,175 315,175" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Nerve / Vessel Pathways (Right) -->
+  <rect x="370" y="95" width="165" height="215" rx="20" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="4"/>
+  <path d="M452 125 V275" stroke="#0D9488" stroke-width="10" stroke-linecap="round"/>
+  <path d="M452 165 L408 140 M452 195 L496 170 M452 225 L410 248" stroke="#0284C7" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="452" cy="125" r="12" fill="#0D9488"/>
+</svg>

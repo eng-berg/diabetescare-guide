@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="600" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0FDFA"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+    <linearGradient id="tealGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" rx="24" fill="url(#bgGrad)"/>
+  <circle cx="490" cy="80" r="65" fill="#CCFBF1" opacity="0.7"/>
+  <circle cx="100" cy="340" r="80" fill="#BAE6FD" opacity="0.5"/>
+  <!-- Medical Shield -->
+  <path d="M300 55 L405 95 V195 C405 270 358 332 300 358 C242 332 195 270 195 195 V95 L300 55Z" fill="#FFFFFF" stroke="#0D9488" stroke-width="6"/>
+  <path d="M300 78 L382 110 V192 C382 254 345 305 300 328 C255 305 218 254 218 192 V110 L300 78Z" fill="#F0FDFA"/>
+  <!-- Heart inside shield -->
+  <path d="M300 245 C300 245 245 210 245 170 C245 148 263 134 282 134 C292 134 298 140 300 146 C302 140 308 134 318 134 C337 134 355 148 355 170 C355 210 300 245 300 245Z" fill="#0D9488"/>
+  <!-- Pulse line -->
+  <polyline points="256,182 276,182 286,162 298,202 310,170 320,182 344,182" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Glucometer (Left) -->
+  <rect x="75" y="135" width="96" height="150" rx="20" fill="#0F172A"/>
+  <rect x="87" y="152" width="72" height="58" rx="10" fill="#E0F2FE"/>
+  <path d="M123 163 C123 163 109 180 109 190 C109 198 115 204 123 204 C131 204 137 198 137 190 C137 180 123 163 123 163Z" fill="#0284C7"/>
+  <circle cx="123" cy="242" r="14" fill="#0D9488"/>
+  <rect x="115" y="285" width="16" height="22" rx="3" fill="#94A3B8"/>
+  <!-- Healthy Apple & Water (Right) -->
+  <circle cx="485" cy="220" r="42" fill="#10B981"/>
+  <path d="M485 178 C485 162 498 152 510 155 C508 168 498 178 485 178Z" fill="#059669"/>
+  <rect x="445" y="280" width="80" height="20" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <!-- Floating Plus Signs -->
+  <path d="M135 80 V104 M123 92 H147" stroke="#0D9488" stroke-width="6" stroke-linecap="round"/>
+  <path d="M475 330 V354 M463 342 H487" stroke="#0284C7" stroke-width="6" stroke-linecap="round"/>
+</svg>

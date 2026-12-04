@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" fill="none">
+  <rect width="600" height="400" rx="24" fill="#F0FDFA"/>
+  <circle cx="110" cy="100" r="65" fill="#CCFBF1"/>
+  <!-- Left & Right Stylized Kidneys -->
+  <path d="M235 110 C175 110 140 160 145 215 C150 265 185 295 230 290 C255 286 262 255 245 235 C232 220 232 180 248 162 C265 142 260 110 235 110Z" fill="#0D9488"/>
+  <path d="M365 110 C425 110 460 160 455 215 C450 265 415 295 370 290 C345 286 338 255 355 235 C368 220 368 180 352 162 C335 142 340 110 365 110Z" fill="#0284C7"/>
+  <!-- Center Shield / Water Drop -->
+  <path d="M300 155 C300 155 270 198 270 220 C270 237 283 250 300 250 C317 250 330 237 330 220 C330 198 300 155 300 155Z" fill="#BAE6FD" stroke="#0284C7" stroke-width="5"/>
+  <!-- Blood Pressure Cuff Accent -->
+  <rect x="200" y="320" width="200" height="36" rx="18" fill="#FFFFFF" stroke="#0D9488" stroke-width="4"/>
+  <circle cx="235" cy="338" r="10" fill="#059669"/>
+  <rect x="260" y="332" width="110" height="12" rx="6" fill="#CBD5E1"/>
+</svg>
